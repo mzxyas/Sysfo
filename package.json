@@ -1,0 +1,20 @@
+{
+  "name": "sysfo",
+  "version": "1.0.0",
+  "description": "Sysfo - invite-only bio link pages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.0.3",
+    "express": "^4.22.3",
+    "multer": "^2.4.0"
+  }
+}
